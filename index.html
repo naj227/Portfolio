@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8">
+<title>My Portfolio</title>
+<meta name="claude:search" content="A personal portfolio styled like a scrapbook composition notebook. A marbled black-and-white cover shows the owner's name and concentrations in Computer Science and Graphic Design; clicking opens to an About Me spread, a current project page and a projects page. Pink, blue and peach palette with handwritten fonts, tape and stickers.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Caveat:wght@500;700&family=Zilla+Slab:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<main class="stage" id="stage">
+
+  <!-- ========== COVER ========== -->
+  <button class="cover" id="cover" aria-label="Open the portfolio notebook">
+
+    <span class="label">
+      <h1><!-- EDIT: your name -->Nadxieli Jimenez Bielma</h1>
+      <span class="lines">Computer Science<br>&amp; Graphic Design</span>
+    </span>
+    <span class="tap">tap to open</span>
+  </button>
+
+  <!-- ========== BOOK ========== -->
+  <section class="book" id="book" aria-label="Portfolio">
+
+    <!-- SPREAD 1: ABOUT ME -->
+    <article class="spread on" id="s-about" aria-label="About me">
+      <div class="page left">
+        <span class="tape" style="top:-8px;left:30px"></span>
+        <p class="hello">Hi, I’m<b><!-- EDIT -->Nadxieli</b></p>
+        
+        <div class="row">
+          <div class="strip" aria-label="Photo placeholders">
+            <div class="ph"><img src="Photos/CSO_0945.JPG" alt="Description of the image"></div>
+            <div class="ph"><img src="Photos/0N5A7709 (1).jpg" alt="Description of the image"></div>
+            <div class="ph"><img src="Photos/me.JPG" alt="Description of the image"></div>
+          </div>
+          <div style="flex:1;min-width:180px">
+            <h3>Integrated Degree in Engineering, Arts & Sciences</h3>
+            <p>I'm a Computer Science and Graphic Design student at Lehigh University, originally from Houston, Texas.
+               I love projects where code and design meet: building something that works well and also feels good to use.
+                From full-stack social platforms to a mobile guide to Bethlehem, I like making things people actually want to open. 
+                When I'm not coding or designing, I'm crocheting the next gift, making content for campus communities, or hanging out with friends!</p>
+            <!--- <p class="script" style="margin-top:16px">By connecting technical design, community work, and effective communication, I aim to create user-centered digital solutions that drive meaningful real-world impact.y?</p> -->
+          </div>
+        </div>
+        <span class="sticker" style="right:22px;bottom:24px;transform:rotate(12deg)" aria-hidden="true">🌸</span>
+      </div>
+
+      <div class="page lined">
+        <span class="tape p" style="top:-6px;right:40px;transform:rotate(5deg)"></span>
+        <h2>about me!</h2>
+        <!-- EDIT: write a few sentences about yourself -->
+        <div class="card">
+          <h3>a few of my favourite things</h3>
+          <dl>
+            <div><dt>colours:</dt><dd>blue + yellow</dd></div>
+            <div><dt>music:</dt><dd>2026 top artist: Bad Bunny </dd></div>
+            <div><dt>show:</dt><dd>Friends</dd></div>
+            <div><dt>hobby:</dt><dd>crocheting & volleyball</dd></div>
+            <div><dt>tools:</dt><dd>Figma, Adobe Design Suite, Git, Jira</dd></div>
+          </dl>
+        </div>
+        <div class="links">
+          <a class="btn" href="mailto:nadxieli.jimenez04@gmail.com">Email</a>
+          <a class = "btn" href="https://www.linkedin.com/in/nadxieli-jimenez-bielma-b06373296" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+        </div>
+        <ul class="chips">
+              <li>Graphic Design</li>
+              <li>UI/UX</li>
+              <li>Front End Developer</li>
+              <li>Social Media and Marketing Design</li>
+              <li>Teaching & Mentoring</li>
+            </ul>
+          <h3>What does it mean to be a part of IDEAS?</h3>
+          <p>IDEAS is a unique program that allows students to pursue two concentrations in one integrated degree. 
+            It has allowed me to explore my interests in both Computer Science and Graphic Design, and to develop a unique skill set that combines technical expertise with creative problem-solving. 
+            Being a part of IDEAS has also given me the opportunity to work on interdisciplinary projects and collaborate with students from diverse backgrounds, which has been an invaluable experience.</p>
+        <span class="sticker" style="right:18px;bottom:14px;transform:rotate(-8deg)" aria-hidden="true">❤️</span>
+      </div>
+    </article>
+
+    <!-- SPREAD 2: CURRENT PROJECT -->
+    <article class="spread" id="s-current" aria-label="Current project">
+      <div class="page grid-paper">
+        <span class="tape b" style="top:-8px;left:40px"></span>
+        <h2>now working on</h2>
+        <div class="shots">
+        <figure><img src="Photos/Opening Page.png" alt="Home-ish opening screen"><figcaption>welcome</figcaption></figure>
+        <figure><img src="Photos/Passport.png" alt="Home-ish passport screen with collected stamps"><figcaption>passport</figcaption></figure>
+        <figure><img src="Photos/Journal.png" alt="Home-ish journal entries screen"><figcaption>journal</figcaption></figure>
+      </div>
+        <!-- <div class="mini" style="margin-top:20px">
+          <div class="slot">extra image 1</div>
+          <div class="slot">extra image 2</div>
+        </div> -->
+      </div>
+      <div class="page lined">
+        <span class="tape p" style="top:-6px;right:50px;transform:rotate(5deg)"></span>
+        <span class="status">in progress</span>
+        <h3 style="font-size:2.2rem;margin-top:10px">Home-ish</h3>
+        <p>A mobile-first experience that encourages users to discover local restaurants, cafes, etc. 
+          User would be able to create a personalized profile, save places they want to visit, and document experiences.
+        </p>
+        <h3>problem</h3>
+        <p>As a student, it is easy to stay on campus, but college is the place that you are going to call home for the next 4 years, 
+          so I want to encourage student to explore the city and find their own home away from home.
+        </p>
+        <h3>built with</h3>
+        <ul class="chips"><li>Figma</li></ul>
+        <div class="todo">
+          <strong class="script">How does this tie to my concentration?</strong>
+          <ul>
+            <li>Computer Science: I am learning how to build a mobile application that is user-friendly and efficient. (under development)</li>
+            <li>Graphic Design: I am learning how to create a visually appealing and intuitive user interface.</li>
+          </ul>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://drive.google.com/file/d/1ZFWvp87OYhkYnvhEUY1vjxV-yfrvmtsw/view?usp=sharing">live demo</a>
+          <a class="btn" href="https://www.figma.com/proto/Yj5EINuqkkOomOCjG5xOjK/IDEAS-Prototype?node-id=54-523&viewport=-385%2C313%2C0.27&t=bia70Gu1P5PpCyAG-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A3">prototype</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- SPREAD 3: MORE PROJECTS -->
+    <article class="spread" id="s-more" aria-label="More projects">
+      <div class="page dots">
+        <span class="tape" style="top:-8px;left:30px"></span>
+        <h2>my projects</h2>
+        <p class="script">Under Construction...</p>
+        <div class="ph-box" style="background:#fff;border-color:var(--pink);color:var(--rust);margin-top:14px"><img src = "Photos/P4.jpg" alt="Project 4"></div>
+      </div>
+      <div class="page grid-paper">
+        <span class="tape p" style="top:-6px;right:40px;transform:rotate(5deg)"></span>
+        <div class="mini" style="grid-template-columns:1fr;gap:22px;margin-top:40px">
+          <div class="slot">project 2 (coming soon)</div>
+          <div class="slot">project 3 (coming soon)</div>
+        </div>
+        <span class="sticker" style="right:20px;bottom:18px;transform:rotate(10deg)" aria-hidden="true">✨</span>
+      </div>
+    </article>
+
+    <nav class="nav" aria-label="Notebook pages">
+      <button data-go="s-about" aria-current="true">about me</button>
+      <button data-go="s-current">current project</button>
+      <button data-go="s-more">projects</button>
+      <button class="close" id="close">close notebook</button>
+    </nav>
+  </section>
+</main>
+
+<script>
+(function(){
+  var stage=document.getElementById('stage'), cover=document.getElementById('cover');
+  var spreads=[].slice.call(document.querySelectorAll('.spread'));
+  var tabs=[].slice.call(document.querySelectorAll('[data-go]'));
+  function show(id){
+    spreads.forEach(function(s){s.classList.toggle('on',s.id===id)});
+    tabs.forEach(function(t){t.setAttribute('aria-current',String(t.dataset.go===id))});
+    try{ if(location.hash!=='#'+id) history.replaceState(null,'','#'+id); }catch(e){}
+  }
+  function open(id){stage.classList.add('opened'); show(id||'s-about');}
+  cover.addEventListener('click',function(){open('s-about')});
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.go)})});
+  document.getElementById('close').addEventListener('click',function(){
+    stage.classList.remove('opened'); try{history.replaceState(null,'','#')}catch(e){}; cover.focus();
+  });
+  var h=(location.hash||'').slice(1);
+  if(document.getElementById(h) && /^s-/.test(h)) open(h);
+})();
+</script>
+</body>
+</html>
